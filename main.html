@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lemonade</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-white selection:bg-[#FF0099] selection:text-white">
+    <header
+      class="flex justify-between items-center px-20 py-6 text-[15px] font-medium"
+    >
+      <nav class="flex space-x-8 text-gray-700">
+        <a href="" class="hover:text-pink-600">Renters</a>
+        <a href="" class="hover:text-pink-600">Homeowners</a>
+        <a href="" class="hover:text-pink-600">Car</a>
+        <a href="" class="hover:text-pink-600">Pet</a>
+        <a href="" class="hover:text-pink-600">Life</a>
+        <a href="" class="hover:text-pink-600">Giveback</a>
+      </nav>
+
+      <h1 class="text-3xl font-semibold italic text-gray-700">Lemonade</h1>
+
+      <a href="" class="text-gray-700 hover:text-pink-600">My Account</a>
+    </header>
+
+    <section class="text-center mt-20">
+      <h2
+        class="text-6xl max-w-4xl mx-auto leading-tight text-gray-700 font-serif"
+      >
+        Forget everything you <br />
+        know about insurance
+      </h2>
+      <p class="text-gray-500 text-lg mt-5">
+        Instant everything. Incredible prices. Big heart.
+      </p>
+      <button class="relative z-10 bg-pink-600 text-white px-8 py-4 rounded-lg text-lg shadow-lg mt-10 cursor-pointer">
+       <a href="register.html">CHECK OUR PRICES</a>
+      </button>
+    </section>
+
+    <section class="relative mt-20">
+      <div
+        class="absolute bottom-0 left-0 right-0 h-64 bg-[url('https://lemonade.com/assets/home-bg-desktop.svg')] bg-contain bg-bottom bg-no-repeat"
+      ></div>
+    </section>
+
+    <div class="text-center">
+      <h1 class="font-bold text-[30px]">
+        The (Almost) 5 Star Insurance Company
+      </h1>
+      <p class="text-gray-600">
+        Lemonade has earned 4.9 stars in the App store, and <br />
+        is also top-rated by Supermoney, Clearsurance, and others
+      </p>
+      <div class="text-[80px]">
+        <i class="fa-solid fa-star" style="color: #ff0099"></i>
+        <i class="fa-solid fa-star" style="color: #ff0099"></i>
+        <i class="fa-solid fa-star" style="color: #ff0099"></i>
+        <i class="fa-solid fa-star" style="color: #ff0099"></i>
+        <i class="fa-solid fa-star" style="color: #ff0099"></i>
+      </div>
+    </div>
+
+    <section class="text-center py-16 px-6">
+      <h2 class="text-4xl font-semibold">Why People Love Lemonade</h2>
+      <p class="text-gray-500 mt-3">
+        A new kind of insurance built for people, not paperwork.
+      </p>
+    </section>
+
+    <section class="grid md:grid-cols-3 gap-8 px-8 md:px-24 pb-20">
+      <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition">
+        <img src="img/alex.png" alt="" class="size-12" />
+        <p class="text-gray-600 italic">
+          “Lemonade paid my claim instantly. I couldn’t believe insurance could
+          be this easy.”
+        </p>
+        <p class="mt-4 font-semibold text-pink-500">– Alex R.</p>
+      </div>
+
+      <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition">
+        <img src="img/taylor.png" alt="" class="size-12" />
+        <p class="text-gray-600 italic">
+          “Beautifully designed app and incredible service. 10/10 would
+          recommend.”
+        </p>
+        <p class="mt-4 font-semibold text-pink-500">– Taylor M.</p>
+      </div>
+
+      <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition">
+        <img src="img/jordan.png" alt="" class="size-12" />
+        <p class="text-gray-600 italic">
+          “Feels great knowing unclaimed money helps charities. Real impact.”
+        </p>
+        <p class="mt-4 font-semibold text-pink-500">– Jordan L.</p>
+      </div>
+    </section>
+
+    <div class="text-center">
+      <h1 class="font-bold text-gray-700 text-[30px]">
+        Incredible Prices. Monthly Subscription. <br />
+        Bundle Discounts.
+      </h1>
+      <section class="flex ml-123 items-center">
+        <br /><br /><br />
+        <i class="fa-solid fa-gem" style="color: #ff0099"></i>
+        <p>Amazing savings when you bundle</p>
+      </section>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-4 max-w-7xl">
+      <div
+        class="flex flex-col items-center text-center bg-white border border-gray-200 rounded-xl p-4 w-48 hover:shadow-md transition"
+      >
+        <img src="img/building.svg" alt="Renters" class="w-16 h-16 mb-3" />
+        <h2 class="text-lg font-semibold mb-1">Renters</h2>
+        <p class="text-gray-600 text-xs mb-4">
+          Coverage for your stuff, in and out of your home
+        </p>
+        <button
+          class="bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold py-1.5 px-3 rounded-md mb-1"
+        >
+          CHECK OUR PRICES
+        </button>
+        <p class="text-gray-400 text-[10px]">FROM $5/MO</p>
+      </div>
+
+      <div
+        class="flex flex-col items-center text-center bg-white border border-gray-200 rounded-xl p-4 w-48 hover:shadow-md transition"
+      >
+        <img src="img/home.svg" alt="Homeowners" class="w-16 h-16 mb-3" />
+        <h2 class="text-lg font-semibold mb-1">Homeowners</h2>
+        <p class="text-gray-600 text-xs mb-4">
+          Protection for your home and stuff
+        </p>
+        <button
+          class="bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold py-1.5 px-3 rounded-md mb-1"
+        >
+          CHECK OUR PRICES
+        </button>
+        <p class="text-gray-400 text-[10px]">FROM $25/MO</p>
+      </div>
+
+      <div
+        class="flex flex-col items-center text-center bg-white border border-gray-200 rounded-xl p-4 w-48 hover:shadow-md transition"
+      >
+        <img src="img/car.svg" alt="Car" class="w-16 h-16 mb-3" />
+        <h2 class="text-lg font-semibold mb-1">Car</h2>
+        <p class="text-gray-600 text-xs mb-4">
+          Protect your car, passengers, and the planet
+        </p>
+        <button
+          class="bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold py-1.5 px-3 rounded-md mb-1"
+        >
+          CHECK OUR PRICES
+        </button>
+        <p class="text-gray-400 text-[10px]">AS LOW AS $30/MO</p>
+      </div>
+
+      <div
+        class="flex flex-col items-center text-center bg-white border border-gray-200 rounded-xl p-4 w-48 hover:shadow-md transition"
+      >
+        <img src="img/pet.svg" alt="Pet" class="w-16 h-16 mb-3" />
+        <h2 class="text-lg font-semibold mb-1">Pet</h2>
+        <p class="text-gray-600 text-xs mb-4">
+          Health insurance for furry family members
+        </p>
+        <button
+          class="bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold py-1.5 px-3 rounded-md mb-1"
+        >
+          CHECK OUR PRICES
+        </button>
+        <p class="text-gray-400 text-[10px]">FROM $10/MO</p>
+      </div>
+
+      <div
+        class="flex flex-col items-center text-center bg-white border border-gray-200 rounded-xl p-4 w-48 hover:shadow-md transition"
+      >
+        <img src="img/life.svg" alt="Term Life" class="w-16 h-16 mb-3" />
+        <h2 class="text-lg font-semibold mb-1">Term Life</h2>
+        <p class="text-gray-600 text-xs mb-4">Protecting the people you love</p>
+        <button
+          class="bg-pink-500 hover:bg-pink-600 text-white text-xs font-semibold py-1.5 px-3 rounded-md mb-1"
+        >
+          CHECK OUR PRICES
+        </button>
+        <p class="text-gray-400 text-[10px]">FROM $8/MO</p>
+      </div>
+    </div>
+
+    <section class="bg-gray-50">
+      <h1 class="text-gray-600 font-semibold text-[30px] text-center">
+        Instant Everything
+      </h1>
+      <p class="text-gray-700 text-center">
+        Maya, our charming artificial intelligence bot, will craft the perfect
+        insurance for you. <br />
+        It couldn’t be easier, or faster
+      </p>
+      <div class="text-[20px] flex">
+        <p class="relative top-[150px] left-[850px]">
+          <span class="font-bold text-gray-700">3 minutes</span><br />
+          To get paid
+        </p>
+        <p class="relative top-[150px] left-[200px]">
+          As little as <br /><span class="font-bold text-gray-700"
+            >90 seconds</span
+          >
+        </p>
+      </div>
+      <div class="flex justify-center relative bottom-[150px]">
+        <img src="img/phones.svg" alt="" class="h-[800px] w-[400px]" />
+      </div>
+    </section>
+
+    <h2 class="text-3xl sm:text-4xl font-bold text-gray-700 mb-2 text-center">
+      Already insured? We’ll help you switch!
+    </h2>
+    <p class="text-gray-500 mb-10 text-center">
+      People left these insurance companies to join Lemonade:
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-6 mb-10">
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-40 h-40"
+      >
+        <span class="text-3xl font-light text-gray-800 mb-1">31%</span>
+        <p class="text-xs text-gray-600 px-4 text-center">
+          Assurant, Farmers, Homesite, Progressive, Stillwater & more...
+        </p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-32 h-32"
+      >
+        <span class="text-2xl font-light text-gray-800 mb-1">19%</span>
+        <p class="text-xs text-gray-600">Allstate</p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-24 h-24"
+      >
+        <span class="text-xl font-light text-gray-800 mb-1">10%</span>
+        <p class="text-xs text-gray-600">Liberty<br />Mutual</p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-28 h-28"
+      >
+        <span class="text-xl font-light text-gray-800 mb-1">16%</span>
+        <p class="text-xs text-gray-600">State Farm</p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-28 h-28"
+      >
+        <span class="text-xl font-light text-gray-800 mb-1">14%</span>
+        <p class="text-xs text-gray-600">Travelers</p>
+      </div>
+
+      <div
+        class="flex flex-col justify-center items-center bg-gray-100 rounded-full w-24 h-24"
+      >
+        <span class="text-xl font-light text-gray-800 mb-1">10%</span>
+        <p class="text-xs text-gray-600">Geico</p>
+      </div>
+    </div>
+
+    <section class="flex justify-center">
+      <button
+        class="bg-[#FF0099] hover:bg-pink-600 text-white font-semibold py-3 px-8 rounded-lg shadow-lg hover:shadow-pink-200 transition"
+      >
+        CHECK PRICES AND SWITCH
+      </button>
+    </section>
+
+    <div>
+      <h1 class="font-bold text-[30px] text-gray-700 text-center">
+        How Lemonade Works
+      </h1>
+      <p class="text-center">
+        Lemonade reverses the traditional insurance model. We treat the premiums
+        you pay as if <br />
+        it's your money, not ours. With Lemonade, everything becomes simple and
+        transparent. We <br />
+        take a flat fee, pay claims super fast, and
+        <span class="underline text-[#FF0099]">give back</span> what’s left to
+        causes you care about.*
+      </p>
+      <section class="flex justify-center align-middle mt-20">
+        <img src="img/pizza.svg" alt="" class="" class="" />
+      </section>
+      <div class="">
+        <p class="relative bottom-[150px] pl-[350px]">
+          A <span class="font-bold text-gray-700">flat fee</span> to <br />
+          run everything
+        </p>
+        <p class="pl-[555px] relative bottom-11">
+          if there's money leftover <br />
+          we <span class="font-bold text-gray-700">give it back to causes</span>
+        </p>
+        <p class="relative pl-[800px] bottom-53">
+          we pay claims <br />
+          <span class="font-bold text-gray-700">super fast</span>
+        </p>
+        <div class="flex justify-center">
+          <img
+            src="img/arrow.png"
+            alt="arrow-pointing-down"
+            class="rotate-[70.8rad] h-[50px] w-[50px] rea"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="">
+      <section class="w-[250px] h-[150px] flex gap-5 relative left-[125px]">
+        <img src="img/directrelief.webp" alt="" />
+        <img src="img/born_this_way_foundation_cover.jpg" alt="" />
+        <img src="img/towriteloveonherarms.png" alt="" />
+        <img src="img/malala.jpg" alt="" />
+        <img src="img/water.png" alt="" />
+      </section>
+      <div class="w-[150px] h-[50px] flex gap-7 relative left-[225px]">
+        <img src="img/cure.png" alt="" />
+        <img src="img/new.jpg" alt="" />
+        <img src="img/tree.png" alt="" />
+        <img src="img/red.png" alt="" />
+        <img src="img/teach.png" alt="" />
+      </div>
+      <section class="w-[150px] h-[50px] flex gap-9 relative left-[300px] mt-9">
+        <img src="img/350.webp" alt="" />
+        <img src="img/aclu.png" alt="" />
+        <img src="img/March_For_Our_Lives.svg" alt="" />
+        <img src="/img/trevor.png" alt="" />
+      </section>
+    </div>
+    <p class="text-gray-400 text-[12px] text-center">
+      * Subject to board discretion and the company meeting certain financial
+      standards. This section does not apply to Life insurance.
+    </p>
+
+    <section class="bg-white py-12">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-12"
+      >
+        <div class="flex flex-col items-center text-center">
+          <img src="img/b-corp.png" alt="B-Corp Certified" class="w-16 mb-4" />
+          <h3 class="text-xl font-semibold mb-2">Designed for Social Impact</h3>
+          <p class="text-gray-600 max-w-xs">
+            Lemonade Inc. is a Public Benefit Corporation and certified B-Corp.
+            Social impact is part of our legal mission and business model – not
+            just marketing fluff.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-center text-center">
+          <img src="img/nyse.png" alt="NYSE" class="w-16 mb-4" />
+          <h3 class="text-xl font-semibold mb-2">NYSE:LMND</h3>
+          <p class="text-gray-600 max-w-xs">
+            Lemonade is a publicly traded company, listed on the New York Stock
+            Exchange under the LMND stock symbol.
+          </p>
+        </div>
+
+        <div class="flex flex-col items-center text-center">
+          <img src="img/a-rated.png" alt="A Rated" class="w-16 mb-4" />
+          <h3 class="text-xl font-semibold mb-2">
+            A-Rated and Backed by Giants
+          </h3>
+          <p class="text-gray-600 max-w-xs">
+            Lemonade is A-rated, fully regulated and reinsured by the most
+            trusted names on the planet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-[#111] text-gray-300 py-16 text-sm">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-8 mb-12">
+          <div>
+            <h3 class="font-semibold text-white mb-3">Renters</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Renters Insurance</a></li>
+              <li><a class="hover:text-pink-400">Renters Insurance Hub</a></li>
+              <li>
+                <a class="hover:text-pink-400">What is Renters Insurance</a>
+              </li>
+              <li>
+                <a class="hover:text-pink-400">Renters Insurance Coverage</a>
+              </li>
+              <li><a class="hover:text-pink-400">Renters Insurance Cost</a></li>
+              <li>
+                <a class="hover:text-pink-400">How to Get Renters Insurance</a>
+              </li>
+              <li><a class="hover:text-pink-400">Car and Renters Bundle</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Homeowners</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Homeowners Insurance</a></li>
+              <li><a class="hover:text-pink-400">Home Insurance Hub</a></li>
+              <li>
+                <a class="hover:text-pink-400">What is Homeowners Insurance</a>
+              </li>
+              <li>
+                <a class="hover:text-pink-400">Homeowners Insurance Coverage</a>
+              </li>
+              <li>
+                <a class="hover:text-pink-400">Homeowners Insurance Cost</a>
+              </li>
+              <li><a class="hover:text-pink-400">Car and Home Bundle</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Car</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Car Insurance</a></li>
+              <li><a class="hover:text-pink-400">Car Insurance Hub</a></li>
+              <li>
+                <a class="hover:text-pink-400">Pay Per Mile Car Insurance</a>
+              </li>
+              <li><a class="hover:text-pink-400">Car Insurance Coverage</a></li>
+              <li>
+                <a class="hover:text-pink-400">Comprehensive Car Insurance</a>
+              </li>
+              <li>
+                <a class="hover:text-pink-400">Car Insurance by Vehicle</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Life</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Term Life Insurance</a></li>
+              <li><a class="hover:text-pink-400">Life Insurance Hub</a></li>
+              <li>
+                <a class="hover:text-pink-400">Life Insurance Coverage</a>
+              </li>
+              <li>
+                <a class="hover:text-pink-400">How Does Life Insurance Work</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Pet</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Pet Insurance</a></li>
+              <li><a class="hover:text-pink-400">Pet Insurance Hub</a></li>
+              <li><a class="hover:text-pink-400">Dog Insurance</a></li>
+              <li><a class="hover:text-pink-400">Cat Insurance</a></li>
+              <li><a class="hover:text-pink-400">Pet Insurance Coverage</a></li>
+              <li><a class="hover:text-pink-400">Pet Insurance Cost</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Features</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Claims</a></li>
+              <li><a class="hover:text-pink-400">Giveback</a></li>
+              <li><a class="hover:text-pink-400">Policy 2.0</a></li>
+              <li><a class="hover:text-pink-400">API</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Company</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Join the Team</a></li>
+              <li><a class="hover:text-pink-400">Partners Program</a></li>
+              <li><a class="hover:text-pink-400">Investor Relations</a></li>
+              <li><a class="hover:text-pink-400">Transparency</a></li>
+              <li><a class="hover:text-pink-400">Reviews</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold text-white mb-3">Resources</h3>
+            <ul class="space-y-2">
+              <li><a class="hover:text-pink-400">Blog</a></li>
+              <li><a class="hover:text-pink-400">FAQ</a></li>
+              <li><a class="hover:text-pink-400">Where We’re Live</a></li>
+              <li><a class="hover:text-pink-400">Insurance Dictionary</a></li>
+              <li><a class="hover:text-pink-400">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-700 my-8"></div>
+
+        <div
+          class="flex flex-col md:flex-row md:items-center md:justify-between gap-4"
+        >
+          <div class="flex items-center gap-4 text-lg">
+            <a class="hover:text-pink-400"><i class="fab fa-facebook-f"></i></a>
+            <a class="hover:text-pink-400"><i class="fab fa-x-twitter"></i></a>
+            <a class="hover:text-pink-400"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a class="hover:text-pink-400"><i class="fab fa-youtube"></i></a>
+            <a class="hover:text-pink-400"><i class="fab fa-tiktok"></i></a>
+          </div>
+
+          <div class="text-gray-500 text-xs leading-5 max-w-4xl">
+            <p>
+              Lemonade Insurance, 5 Crosby St. 3rd floor, New York, NY 10013 |
+              Terms of Service | Legal Stuff | Privacy Pledge | Accessibility
+            </p>
+            <p class="mt-2">
+              Property and casualty insurance is provided by Lemonade Insurance
+              Company (LIC)... (you can add full text here)
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
